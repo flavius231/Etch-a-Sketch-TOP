@@ -1,1 +1,2 @@
 # Etch-a-Sketch-TOP
+Proiect in care apesi un buton, introduci de la tastatura un numar si pagina face automat un patrat care contine pe lungime si latime patratele de dimensiuni impartite egal in numarul introdus, in caz contrar pagina solicita sa introduci un numar.
